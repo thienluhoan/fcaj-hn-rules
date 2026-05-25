@@ -1,4 +1,4 @@
-baseURL = "https://hn-rules.fcjuni.com/"
+baseURL = "https://hn-rules.awsfcaj.com/"
 relativeURLs = true
 canonifyURLs = true
 defaultContentLanguage = "vi"
