@@ -90,7 +90,7 @@ Mỗi sự kiện cần ghi rõ:
 
 #### 2.1. Hình thức khuyến khích
 
-* Workshop website: [Mẫu workshop ↗](https://workshop-sample.fcjuni.com/)
+* Workshop website: [Mẫu workshop ↗](https://workshop-sample.awsfcaj.com/)
 * Template gợi ý: [FCAJ Workshop Template ↗](https://github.com/thienluhoan/fcj-workshop-template) trên GitHub
 
 #### 2.2. Yêu cầu bắt buộc
